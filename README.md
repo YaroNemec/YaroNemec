@@ -1,6 +1,6 @@
 ### Adrian Yaroslav Nemec Cabero
 
-Final-year Computer Systems Engineering student at Universidad Privada Boliviana (Cochabamba, Bolivia).
+Computer Systems Engineering graduate from Universidad Privada Boliviana (Cochabamba, Bolivia), degree defense pending.
 I build data pipelines, applied AI and agent-driven automation, end to end.
 
 **Now**
